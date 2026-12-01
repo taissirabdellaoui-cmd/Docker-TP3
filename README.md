@@ -208,11 +208,4 @@ docker volume rm myvolume
 - Use volumes for data that must outlive a container.
 - Use environment variables to configure containers without changing the image.
 
-## Repository structure
 
-```
-docker-tp3-isi/
-├── README.md
-└── report/
-    └── TP3_Docker_Report.pdf
-```
